@@ -2,10 +2,8 @@
 
 Automação inteligente com n8n + IA (Gemini) + Google Sheets + Gmail + Telegram
 
-<img width="933" height="552" alt="image" src="https://github.com/user-attachments/assets/224cbf75-2ddf-416d-88a0-cd91a7639d3b" />
-<img width="3698" height="2778" alt="image" src="https://github.com/user-attachments/assets/92544926-857f-47d6-988c-8e0dfb8aba79" />
 
-<img width="1520" height="760" alt="image" src="https://github.com/user-attachments/assets/d1f4b66c-0ae0-4f18-8210-6e3abebebd7d" />
+<img width="1891" height="772" alt="agente de IA para análise de reembolsos" src="https://github.com/user-attachments/assets/85bd4afc-1f62-4543-940a-d1401c75a94f" />
 
 
 4
